@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "description": "Verified Visual C++ 2005 SP1 (cl 14.00.50727.762, link/lib 8.00.50727.762) and Windows Server 2003 R2 Platform SDK import libraries; automatic downloads unavailable.",
+  "provenance": {
+    "compiler_linker_crt_kernel32": "Visual C++ 2005 (Express Edition) with Service Pack 1, build 50727.762; kernel32.lib from its VC lib folder",
+    "mt": "mt.exe 5.2.3790.2075 in the same VC bin folder",
+    "headers": "VC8 SP1 C/C++ headers and the Windows Server 2003 R2 Platform SDK (March 2006) headers",
+    "user32_gdi32_winmm": "Microsoft Platform SDK for Windows Server 2003 R2 (March 2006), Lib folder"
+  },
+  "vc": {
+    "bin/cl.exe": "71c93ca5bddc9b2816d0e053cac2b952f926f6b9321fab6b1ab6e8603621324c",
+    "bin/c1.dll": "be425bf69704a3717a0265574a357cc64e7daf42ae269c30ba5cda651e244254",
+    "bin/c1xx.dll": "391b9d99bfd3566922623b156e38b7e3f780f2a18fdaa440982ad09961297b0d",
+    "bin/c2.dll": "497d1ffe57f75db8b458167bdea475f3962829e139b355a2672a4ef51c716413",
+    "bin/link.exe": "16beda175e8e83f45187c0cd18eed06d0ec26a401d0bbc3544074c57eeebaff5",
+    "bin/lib.exe": "5053e465028f01a5ab36709d702dd6e31233e451a4a71a59ea9efd7a7a304090",
+    "bin/mt.exe": "c6e5cb4485de24134deec544f5484cb7f2f285326fd5f22d57cdf82a28c0711e",
+    "lib/libcmt.lib": "3bc6c5b90f8507964839fd0264d8565c3b766d01f9efcad336532a11e8f06ac3",
+    "lib/libcpmt.lib": "e1b17cb213bfcf77e3c0988f8cb33ec8be143872d1c52de62c5da07ea1eb8031",
+    "lib/oldnames.lib": "321bcc7062455d96193333fe291e77e10d5c96616c40dec1784161c6a2bdbe82",
+    "lib/kernel32.lib": "42a96eb7aac53303254d4a5e061e94429d436dab353ff37774314c31dee4e6f2"
+  },
+  "sdk": {
+    "Lib/user32.lib": "ad95124a0182d955a0065f5817ee92746f602d0535a1c359a2789c422b830c2a",
+    "Lib/gdi32.lib": "f4406a901fd94faa227058c6366d62a3f8ef26de0f44abe51e456056552643de",
+    "Lib/winmm.lib": "7964d85ac35ba37829058093927ba0f22c08b5d506c512b552c54bc1a2db6202"
+  }
+}

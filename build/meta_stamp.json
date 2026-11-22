@@ -1,0 +1,7 @@
+{
+  "source": "original cod2rad.exe (values only)",
+  "timestamp": 1236987448,
+  "rsds_guid_hex": "07206b101a7b1a48b60d4c4abde783db",
+  "rsds_age": 1,
+  "notes": "Recorded link timestamp and RSDS GUID/age; only these metadata fields are stamped, then the PE checksum is recomputed."
+}

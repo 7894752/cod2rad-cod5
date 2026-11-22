@@ -1,0 +1,516 @@
+{
+ "_comment": "Static build manifest: measured compile flags per translation unit and the link order of the objects.",
+ "compile_flag_sets": {
+  "gl": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Oy",
+   "/MT",
+   "/GS-",
+   "/GR",
+   "/EHsc",
+   "/Zi",
+   "/arch:SSE",
+   "/TP",
+   "/GF-",
+   "/GL",
+   "/Gy-"
+  ],
+  "gl_ndebug": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Oy",
+   "/MT",
+   "/GS-",
+   "/GR",
+   "/EHsc",
+   "/Zi",
+   "/arch:SSE",
+   "/TP",
+   "/GF-",
+   "/GL",
+   "/Gy-",
+   "/DNDEBUG"
+  ],
+  "gl_eha": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Oy",
+   "/MT",
+   "/GS-",
+   "/GR",
+   "/EHa",
+   "/Zi",
+   "/arch:SSE",
+   "/TP",
+   "/GF-",
+   "/GL",
+   "/Gy-"
+  ],
+  "gl_z7_x87_gy_ndebug": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/MT",
+   "/TP",
+   "/Gy",
+   "/GF-",
+   "/GL",
+   "/Z7",
+   "/DNDEBUG",
+   "/GS-"
+  ],
+  "gl_z7_x87_ndebug": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/MT",
+   "/TP",
+   "/Gy-",
+   "/GF-",
+   "/GL",
+   "/Z7",
+   "/DNDEBUG",
+   "/GS-"
+  ],
+  "gl_z7_x87_gy_gf_ndebug": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/MT",
+   "/TP",
+   "/GL",
+   "/Z7",
+   "/DNDEBUG",
+   "/Gy",
+   "/GF",
+   "/GS-"
+  ]
+ },
+ "translation_units": [
+  {
+   "source": "src/cod2rad/aabbtree.cpp",
+   "flags": "gl",
+   "obj": "aabbtree.obj"
+  },
+  {
+   "source": "src/cod2rad/bspfile.cpp",
+   "flags": "gl_ndebug",
+   "obj": "bspfile.obj"
+  },
+  {
+   "source": "src/cod2rad/cmdlib.cpp",
+   "flags": "gl",
+   "obj": "cmdlib.obj"
+  },
+  {
+   "source": "src/cod2rad/cmdlib_filesystem.cpp",
+   "flags": "gl",
+   "obj": "cmdlib_filesystem.obj"
+  },
+  {
+   "source": "src/cod2rad/cmdline.cpp",
+   "flags": "gl",
+   "obj": "cmdline.obj"
+  },
+  {
+   "source": "src/cod2rad/cod2rad.cpp",
+   "flags": "gl_eha",
+   "obj": "cod2rad.obj"
+  },
+  {
+   "source": "src/cod2rad/compile.cpp",
+   "flags": "gl",
+   "obj": "compile.obj"
+  },
+  {
+   "source": "src/cod2rad/geometry.cpp",
+   "flags": "gl",
+   "obj": "geometry.obj"
+  },
+  {
+   "source": "src/cod2rad/gfx_imports.cpp",
+   "flags": "gl",
+   "obj": "gfx_imports.obj"
+  },
+  {
+   "source": "src/cod2rad/groundlight.cpp",
+   "flags": "gl",
+   "obj": "groundlight.obj"
+  },
+  {
+   "source": "src/cod2rad/harmonics.cpp",
+   "flags": "gl_z7_x87_gy_ndebug",
+   "obj": "harmonics.obj"
+  },
+  {
+   "source": "src/cod2rad/lightgrid.cpp",
+   "flags": "gl",
+   "obj": "lightgrid.obj"
+  },
+  {
+   "source": "src/cod2rad/lighting.cpp",
+   "flags": "gl",
+   "obj": "lighting.obj"
+  },
+  {
+   "source": "src/cod2rad/lightmap_bleed.cpp",
+   "flags": "gl",
+   "obj": "lightmap_bleed.obj"
+  },
+  {
+   "source": "src/cod2rad/linearmapping.cpp",
+   "flags": "gl",
+   "obj": "linearmapping.obj"
+  },
+  {
+   "source": "src/cod2rad/mapio.cpp",
+   "flags": "gl",
+   "obj": "mapio.obj"
+  },
+  {
+   "source": "src/cod2rad/maskedmaterial.cpp",
+   "flags": "gl",
+   "obj": "maskedmaterial.obj"
+  },
+  {
+   "source": "src/cod2rad/materials.cpp",
+   "flags": "gl",
+   "obj": "materials.obj"
+  },
+  {
+   "source": "src/cod2rad/modelcollision.cpp",
+   "flags": "gl",
+   "obj": "modelcollision.obj"
+  },
+  {
+   "source": "src/cod2rad/oldgrid.cpp",
+   "flags": "gl_ndebug",
+   "obj": "oldgrid.obj"
+  },
+  {
+   "source": "src/cod2rad/pointlights.cpp",
+   "flags": "gl",
+   "obj": "pointlights.obj"
+  },
+  {
+   "source": "src/cod2rad/poly2d.cpp",
+   "flags": "gl",
+   "obj": "poly2d.obj"
+  },
+  {
+   "source": "src/cod2rad/polyfile.cpp",
+   "flags": "gl",
+   "obj": "polyfile.obj"
+  },
+  {
+   "source": "src/cod2rad/polylib.cpp",
+   "flags": "gl",
+   "obj": "polylib.obj"
+  },
+  {
+   "source": "src/cod2rad/print.cpp",
+   "flags": "gl",
+   "obj": "print.obj"
+  },
+  {
+   "source": "src/cod2rad/targetplatform.cpp",
+   "flags": "gl",
+   "obj": "targetplatform.obj"
+  },
+  {
+   "source": "src/cod2rad/threads.cpp",
+   "flags": "gl",
+   "obj": "threads.obj"
+  },
+  {
+   "source": "src/cod2rad/cm_tracebox.cpp",
+   "flags": "gl",
+   "obj": "cm_tracebox.obj"
+  },
+  {
+   "source": "src/cod2rad/dobj.cpp",
+   "flags": "gl",
+   "obj": "dobj.obj"
+  },
+  {
+   "source": "src/cod2rad/dobj_skel.cpp",
+   "flags": "gl_ndebug",
+   "obj": "dobj_skel.obj"
+  },
+  {
+   "source": "src/cod2rad/dobj_utils.cpp",
+   "flags": "gl",
+   "obj": "dobj_utils.obj"
+  },
+  {
+   "source": "src/cod2rad/r_xsurface_load_obj.cpp",
+   "flags": "gl",
+   "obj": "r_xsurface_load_obj.obj"
+  },
+  {
+   "source": "src/cod2rad/scr_memorytree.cpp",
+   "flags": "gl_ndebug",
+   "obj": "scr_memorytree.obj"
+  },
+  {
+   "source": "src/cod2rad/scr_stringlist.cpp",
+   "flags": "gl_ndebug",
+   "obj": "scr_stringlist.obj"
+  },
+  {
+   "source": "src/cod2rad/xmodel.cpp",
+   "flags": "gl",
+   "obj": "xmodel.obj"
+  },
+  {
+   "source": "src/cod2rad/xmodel_load_obj.cpp",
+   "flags": "gl_ndebug",
+   "obj": "xmodel_load_obj.obj"
+  },
+  {
+   "source": "src/cod2rad/xmodel_load_phys_collmap.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "xmodel_load_phys_collmap.obj"
+  },
+  {
+   "source": "src/cod2rad/xmodel_utils.cpp",
+   "flags": "gl",
+   "obj": "xmodel_utils.obj"
+  },
+  {
+   "source": "src/cod2rad/universal/com_convexhull.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "com_convexhull.obj"
+  },
+  {
+   "source": "src/cod2rad/assertive.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "assertive.obj"
+  },
+  {
+   "source": "src/cod2rad/win_main.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "win_main.obj"
+  },
+  {
+   "source": "src/cod2rad/com_files.cpp",
+   "flags": "gl",
+   "obj": "com_files.obj"
+  },
+  {
+   "source": "src/cod2rad/com_math.cpp",
+   "flags": "gl",
+   "obj": "com_math.obj"
+  },
+  {
+   "source": "src/cod2rad/com_math_anglevectors.cpp",
+   "flags": "gl",
+   "obj": "com_math_anglevectors.obj"
+  },
+  {
+   "source": "src/cod2rad/com_memory.cpp",
+   "flags": "gl",
+   "obj": "com_memory.obj"
+  },
+  {
+   "source": "src/cod2rad/com_pack.cpp",
+   "flags": "gl",
+   "obj": "com_pack.obj"
+  },
+  {
+   "source": "src/cod2rad/com_shared.cpp",
+   "flags": "gl",
+   "obj": "com_shared.obj"
+  },
+  {
+   "source": "src/cod2rad/dvar.cpp",
+   "flags": "gl",
+   "obj": "dvar.obj"
+  },
+  {
+   "source": "src/cod2rad/q_parse.cpp",
+   "flags": "gl",
+   "obj": "q_parse.obj"
+  },
+  {
+   "source": "src/cod2rad/q_shared.cpp",
+   "flags": "gl",
+   "obj": "q_shared.obj"
+  },
+  {
+   "source": "src/cod2rad/win_common.cpp",
+   "flags": "gl",
+   "obj": "win_common.obj"
+  },
+  {
+   "source": "src/cod2rad/adler32.c",
+   "flags": "gl",
+   "obj": "adler32.obj"
+  },
+  {
+   "source": "src/cod2rad/compress.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "compress.obj"
+  },
+  {
+   "source": "src/cod2rad/crc32.cpp",
+   "flags": "gl_z7_x87_gy_gf_ndebug",
+   "obj": "crc32.obj"
+  },
+  {
+   "source": "src/cod2rad/deflate.cpp",
+   "flags": "gl",
+   "obj": "deflate.obj"
+  },
+  {
+   "source": "src/cod2rad/infblock.cpp",
+   "flags": "gl",
+   "obj": "infblock.obj"
+  },
+  {
+   "source": "src/cod2rad/infcodes.c",
+   "flags": "gl",
+   "obj": "infcodes.obj"
+  },
+  {
+   "source": "src/cod2rad/inffast.cpp",
+   "flags": "gl",
+   "obj": "inffast.obj"
+  },
+  {
+   "source": "src/cod2rad/inflate.cpp",
+   "flags": "gl",
+   "obj": "inflate.obj"
+  },
+  {
+   "source": "src/cod2rad/inftrees.cpp",
+   "flags": "gl",
+   "obj": "inftrees.obj"
+  },
+  {
+   "source": "src/cod2rad/infutil.c",
+   "flags": "gl",
+   "obj": "infutil.obj"
+  },
+  {
+   "source": "src/cod2rad/trees.cpp",
+   "flags": "gl",
+   "obj": "trees.obj"
+  },
+  {
+   "source": "src/cod2rad/uncompr.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "uncompr.obj"
+  },
+  {
+   "source": "src/cod2rad/zutil.cpp",
+   "flags": "gl",
+   "obj": "zutil.obj"
+  },
+  {
+   "source": "src/cod2rad/unzip.cpp",
+   "flags": "gl",
+   "obj": "unzip.obj"
+  },
+  {
+   "source": "src/cod2rad/zutil_tables.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "zutil_tables.obj"
+  },
+  {
+   "source": "src/cod2rad/r_image_wavelet.cpp",
+   "flags": "gl",
+   "obj": "r_image_wavelet.obj"
+  },
+  {
+   "source": "src/cod2rad/r_imagedecode.cpp",
+   "flags": "gl",
+   "obj": "r_imagedecode.obj"
+  },
+  {
+   "source": "src/cod2rad/r_light_load_obj.cpp",
+   "flags": "gl",
+   "obj": "r_light_load_obj.obj"
+  },
+  {
+   "source": "src/cod2rad/r_xsurface.cpp",
+   "flags": "gl",
+   "obj": "r_xsurface.obj"
+  },
+  {
+   "source": "src/cod2rad/physpreset_load_obj.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "physpreset_load_obj.obj"
+  },
+  {
+   "source": "src/cod2rad/xmodel_phys_geometry.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "xmodel_phys_geometry.obj"
+  },
+  {
+   "source": "src/cod2rad/md4.cpp",
+   "flags": "gl",
+   "obj": "md4.obj"
+  },
+  {
+   "source": "src/cod2rad/universal/blackbox.cpp",
+   "flags": "gl_z7_x87_ndebug",
+   "obj": "blackbox.obj"
+  }
+ ],
+ "native_library": {
+  "name": "native",
+  "flags": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/MT",
+   "/GS-",
+   "/Gy"
+  ],
+  "members": [
+   {
+    "source": "src/native/cvn.cpp",
+    "lang": "/TP",
+    "obj": "cvn.obj"
+   },
+   {
+    "source": "src/native/oldgrid_pod.c",
+    "lang": "/TC",
+    "obj": "oldgrid_pod.obj"
+   }
+  ],
+  "include": [
+   "src/cod2rad"
+  ],
+  "note": "compiled without /GL and without the Platform SDK include path; linked as a static library after libcmt"
+ },
+ "link_flags": [
+  "/NOLOGO",
+  "/BASE:0x400000",
+  "/LTCG",
+  "/INCREMENTAL:NO",
+  "/DEBUG",
+  "/SUBSYSTEM:CONSOLE",
+  "/LARGEADDRESSAWARE",
+  "/FIXED",
+  "/STACK:1048576",
+  "/OPT:REF,ICF",
+  "/RELEASE",
+  "/MANIFEST"
+ ],
+ "link_libraries": [
+  "winmm.lib",
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib",
+  "libcmt.lib",
+  "@native"
+ ],
+ "pdbaltpath": "D:\\cod5\\cod\\cod5modtools\\bin\\cod2rad.pdb",
+ "link_inputs_note": "objects in translation_units order, then link_libraries in this order (winmm first); the manifest written by /MANIFEST is embedded with mt.exe as resource 1"
+}
