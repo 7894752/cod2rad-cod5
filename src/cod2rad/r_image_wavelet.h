@@ -21,8 +21,6 @@ enum WaveletFormatConstants
 	WAVELET_HUFFMAN_ESCAPE_VALUE = -32768
 };
 
-
-
 struct WaveletHuffmanDecode
 {
 	short value;

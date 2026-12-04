@@ -52,8 +52,6 @@ extern LightGridGlobals g_lightGridGlob;
 
 extern "C" int primaryLightCount;
 
-
-
 extern "C" LightGridHeader lightGridHeader;
 
 extern unsigned int g_firstRegionHull[255], g_firstRegionAxis[255];

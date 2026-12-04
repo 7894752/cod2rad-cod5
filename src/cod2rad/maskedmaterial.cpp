@@ -15,9 +15,6 @@ static byte *AlphaMaskForMaterial(const MaterialInfoRaw *material, const GfxRawI
 
 static MaskedMaterial *FindExistingMaskedMaterial(const char *name, unsigned flags);
 
-
-
-
 /*
 =============
 AlphaMaskForMaterial

@@ -45,11 +45,6 @@ static void StoreLightBytes(int, int, int, const float (*const)[3], const float 
 static void BuildFinalLightmapSample(int, int, int, int);
 #define ARRAY_COUNT( array ) (sizeof( array ) / (sizeof( array[0] ) * (sizeof( array ) != 4 || sizeof( array[0] ) <= 4)))
 
-
-
-
-
-
 inline float Dot(const float *a, const float *b);
 inline float PositiveDot(const float *a, const float *b);
 static void ForEachLightingSample(void(*callback)(int, int, int, int), int threads);
@@ -89,9 +84,7 @@ extern void ApplySkyLightingToSampleVars(LightingSampleVars *);
 
 static void StoreSimpleLightmapBytes(int lightmap, int s, int t, const float *const color);
 
-
-
-
+#line 95
 /*
 =============
 Lightmap_WriteBmp

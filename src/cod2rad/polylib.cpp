@@ -28,8 +28,7 @@ extern "C"
 	int windingCount;
 }
 
-
-
+#line 33
 struct HullWindingNode
 {
 	const winding_t *winding;

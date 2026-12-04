@@ -15,14 +15,6 @@ cod2rad (Call of Duty: World at War) - source reconstruction.
 #include "model_headers/xmodel.h"
 #include "cmdlib.h"
 
-
-
-
-
-
-
-
-
 // Each collision-map geometry record is 68 bytes.
 struct cbrushside_t
 {

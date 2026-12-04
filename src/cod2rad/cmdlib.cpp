@@ -50,8 +50,7 @@ static void *qblockmalloc(int size);
 
 const char *PreviousFolder(const char *path, const char *pos);
 
-
-
+#line 55
 inline unsigned int I_strlen(const char *s)
 {
 	return strlen(s);
@@ -397,8 +396,6 @@ void Com_PrintWarning(int channel, const char *fmt, ...)
 	va_end(argptr);
 }
 
-
-
 char *ExpandArg(const char *path)
 {
 	static char full[1024];
@@ -567,9 +564,6 @@ void ExtractFileExtension(const char *path, char *dest)
 	strcpy(dest, src);
 }
 
-
-
-
 short BigShort(short l)
 {
 	byte b1, b2;
@@ -658,9 +652,6 @@ void ConvertDOSToUnixName(char *dst, const char *src)
 	}
     *dst = 0;
 }
-
-
-
 
 int Q_strncasecmp(const char *s1, const char *s2, int n)
 {

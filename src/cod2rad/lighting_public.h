@@ -36,11 +36,6 @@ struct LightingSubSample
 	int x, y;
 };
 
-
-
-
-
-
 struct WeightedSample
 {
 	int lightmapIndex, primaryLightIndex, s, t;

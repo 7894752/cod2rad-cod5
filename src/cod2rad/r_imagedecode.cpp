@@ -48,7 +48,6 @@ static void Image_CopyBitmapData(GfxRawImage *image, GfxImageFileHeader *imageFi
 	int pixelCount = imageFile->dimensions[1] * imageFile->dimensions[0];
 	GfxRawPixel *pixel = image->pixels;
 
-
 	switch (imageFile->format)
 	{
 	case IMG_FORMAT_BITMAP_RGBA:
